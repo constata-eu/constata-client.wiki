@@ -1,17 +1,12 @@
----
-layout: documentation
-title: Docs
----
 # Resumen
 
 Con esta documentación podrás utilizar íntegramente la command line interface (cli) para interactuar con nuestra API.
 Si cuentas con una experiencia mínima utilizando la línea de comandos de GNU/Linux, no tendrás ningún inconveniente en seguir la documentación.  
 **Si necesitas asistencia para la integración de nuestro servicio a tu proyecto, contáctate con nosotros.**
-<div id="instalacion"></div>
 
 
 
-## Instalación y Configuración constata-cli (GNU/Linux)
+# Instalación y Configuración constata-cli (GNU/Linux)
 
 1. Descarga el binario
 
@@ -61,7 +56,7 @@ Lo repites:
 7. Observarás el siguiente mensaje, debes anotar las 12 palabras de recuperación de tu clave privada, si pierdes acceso las necesitarás junto al password master seed:
 
     A file has been created in constata_conf.json with your private key
-     encrypted with your daily password.
+    encrypted with your daily password.
 
     Now, we need you to write down these words on paper, in the order they're presented.
     They are your master seed. Don't write down your master seed password though.
@@ -122,10 +117,11 @@ Verás en pantalla información útil sobre cómo utilizar constata-cli:
 
 
 ***
+# Utilizar constata-cli
 
-### Firmar un documento
+### Sellar un documento
 
-Para firmar un documento, simplemente ejecutas ./constata-cli-linux stamp *[DOCUMENTO]*  
+Para selalr un documento, simplemente ejecutas ./constata-cli-linux stamp *[DOCUMENTO]*  
 Por ejemplo:
 
 `./constata-cli-linux stamp mi_certificado.pdf`
@@ -179,7 +175,7 @@ Aquí hay dos líneas muy importantes: "state" y "document_id". Puedes observar 
 
 ### Chequear estado de un documento
 
-Para chequear el estado de nuestro documento podemos utilizar el subcomando show seguido del document_id de nuestro documento:
+Para chequear el estado de nuestro documento podemos utilizar el subcomando `show` seguido del "document_id" de nuestro documento:
 
 `./constata-cli-linux show "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd"`
 
