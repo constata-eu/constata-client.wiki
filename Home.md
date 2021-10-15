@@ -53,10 +53,8 @@ Lo repites:
 
     ? Repeat password ›
 
-7. Observarás el siguiente mensaje, debes anotar las 12 palabras de recuperación de tu clave privada, si pierdes acceso las necesitarás junto al password master seed:
+Observarás el siguiente mensaje. Recuerda tomar nota de las 12 palabras de recuperación de tu clave privada, si pierdes el acceso las necesitarás junto al password master seed:
 
-
-    ? Repeat password ›
 
     A file has been created in constata_conf.json with your private key
     encrypted with your daily password.
