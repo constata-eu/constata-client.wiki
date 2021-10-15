@@ -2,7 +2,9 @@
 
 Con esta documentación podrás utilizar íntegramente la command line interface (cli) para interactuar con nuestra API.
 Si cuentas con una experiencia mínima utilizando la línea de comandos de GNU/Linux, no tendrás ningún inconveniente en seguir la documentación.  
-**Si necesitas asistencia para la integración de nuestro servicio a tu proyecto, contáctate con nosotros.**
+
+
+**Si necesitas asistencia para la integración de nuestro servicio a tu proyecto, contáctate con nosotros a través de soporte@constata.eu o en https://constata.eu**
 
 
 
