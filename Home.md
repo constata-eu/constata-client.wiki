@@ -11,9 +11,7 @@ Si cuentas con una experiencia mínima utilizando la línea de comandos de GNU/L
 
 
 
-## Instalación y Configuración constata-cli
-
-### GNU/Linux
+## Instalación y Configuración constata-cli (GNU/Linux)
 
 ###### 1) Descarga el binario
 
@@ -29,7 +27,9 @@ Descarga el binario de constata-cli-linux para utilizar nuestra API.
 
 `./constata-cli-linux`
 
-###### 4) Observarás esto en pantalla, debes seguir las instrucciones para generar tu clave privada antes de continuar, debés seleccionar "Let's create one now":
+###### 4) Generar clave privada
+
+Observarás esto en pantalla, debes seguir las instrucciones para generar tu clave privada antes de continuar, debés seleccionar "Let's create one now":
 
 
     Constata's API authenticates you using your own private key.  
