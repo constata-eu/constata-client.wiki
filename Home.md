@@ -13,21 +13,21 @@ Si cuentas con una experiencia mínima utilizando la línea de comandos de GNU/L
 
 ## Instalación y Configuración constata-cli (GNU/Linux)
 
-###### 1) Descarga el binario
+1. Descarga el binario
 
 Descarga el binario de constata-cli-linux para utilizar nuestra API.
 
 `wget https://github.com/constata-eu/constata-client/releases/download/rc-2/constata-cli-linux`
 
-###### 2) Otórgale permisos de ejecución:
+2. Otórgale permisos de ejecución:
 
 `chmod +x constata-cli-linux`
 
-###### 3) Ejecuta el binario
+3. Ejecuta el binario
 
 `./constata-cli-linux`
 
-###### 4) Generar clave privada
+4. Generar clave privada
 
 Observarás esto en pantalla, debes seguir las instrucciones para generar tu clave privada antes de continuar, debés seleccionar "Let's create one now":
 
@@ -42,7 +42,7 @@ Observarás esto en pantalla, debes seguir las instrucciones para generar tu cla
     ❯ Let's create one now.  
       Exit for now. I'll bring my config over.
 
-###### 5) Debes introducir tu password de uso habitual (lo solicitará para sellar documentos)
+5. Debes introducir tu password de uso habitual (lo solicitará para sellar documentos)
 
     ? Type a daily password ›
 
@@ -51,14 +51,14 @@ Lo repites:
     ? Repeat password ›
 
 
-###### 6) Debes introducir un password para la semilla de tu clave (solo se solicitará en caso de que pierdas el acceso a tus llaves):
+6. Debes introducir un password para la semilla de tu clave (solo se solicitará en caso de que pierdas el acceso a tus llaves):
     ? Type a different password for the master seed ›
 
 Lo repites:
 
     ? Repeat password ›
 
-###### 7) Observarás el siguiente mensaje, debes anotar las 12 palabras de recuperación de tu clave privada, si pierdes acceso las necesitarás junto al password master seed:
+7. Observarás el siguiente mensaje, debes anotar las 12 palabras de recuperación de tu clave privada, si pierdes acceso las necesitarás junto al password master seed:
 
     A file has been created in constata_conf.json with your private key
      encrypted with your daily password.
@@ -122,11 +122,10 @@ Verás en pantalla información útil sobre cómo utilizar constata-cli:
 
 
 ***
-<div id="stamp"></div>
 
 ### Firmar un documento
 
-###### Para firmar un documento, simplemente ejecutas ./constata-cli-linux stamp *[DOCUMENTO]*  
+Para firmar un documento, simplemente ejecutas ./constata-cli-linux stamp *[DOCUMENTO]*  
 Por ejemplo:
 
 `./constata-cli-linux stamp mi_certificado.pdf`
@@ -176,11 +175,11 @@ Aquí hay dos líneas muy importantes: "state" y "document_id". Puedes observar 
 "document_id" es la cadena de caracteres que identifica a tu documento, puedes observar en nuestra salida d ejemplo "document_id": "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd". Nos será de utilidad para hacer consultas sobre el estado de este documento.
 
 ***
-<div id="show"></div>
+
 
 ### Chequear estado de un documento
 
-###### Para chequear el estado de nuestro documento podemos utilizar el subcomando show seguido del document_id de nuestro documento:
+Para chequear el estado de nuestro documento podemos utilizar el subcomando show seguido del document_id de nuestro documento:
 
 `./constata-cli-linux show "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd"`
 
@@ -228,12 +227,10 @@ Solicitará tu password
 El documento ya no se encuentra en draft, observamos que su estado a cambiado a enviado: ""state": "Submitted"".
 
 ***
-<div id="list"></div>
-
 
 ### Listar todos los archivos sellados
 
-###### Para listar todos aquellos documentos que hayas sellado, puedes utilizar el subcomando list:
+Para listar todos aquellos documentos que hayas sellado, puedes utilizar el subcomando list:
 
 `./constata-cli-linux list`
 
@@ -245,18 +242,16 @@ La salida te mostrará todos los documentos que hayas sellado, se encuentren pub
 
 ***
 
-<div id="fetch"></div>
 
 ### Descarga el certificado
 
-
-###### Los certificados de Constata se descargan en un html autocontenido.
+Los certificados de Constata se descargan en un html autocontenido.
 
 Esto significa que el certificado html que descargas contiene el documento certificado
-(puedes acceder a este sin conexión a Internet) y además lo valida consultando
+(puedes acceder a este sin conexión a Internet) y además lo valida consultando a
 la API de Constata (con conexión a Internet).
 
-###### Para descargar un certificado utilizas el subcomando fetch-proof seguido del "document_id" y rediriges la salida hacia el nombre que deseas para tu certificado html:
+Para descargar un certificado utilizas el subcomando fetch-proof seguido del "document_id" y rediriges la salida hacia el nombre que deseas para tu certificado html:
 
 *./constata-cli-linux fetch-proof [DOCUMENT_ID] > [NOMBRE_DEL_CERTIFICADO].html*
 
@@ -266,12 +261,9 @@ Por ejemplo,
 
 ***
 
-<div id="verification"></div>
-
 ### Vincula tu firma a un website
 
-
-###### Es posible vincular tu firma (public key) con un sitio web que administres.
+Es posible vincular tu firma (public key) con un sitio web que administres.
 
 Para ello debes crear un archivo llamado *miSitio_eu_domain_verification.txt* y guardarlo al nivel raíz de tu sitio.  
 Este archivo debe contener el código que obtienes con el subcomando verify-website seguido de la url de tu sitio.
@@ -303,7 +295,7 @@ Para observar el estado de la verificación de tu sitio web, debes utilizar el s
 `./constata-cli-linux website-verifications`
 
 ***
-<div id="multistamp"></div>
+
 # Casos de Uso
 
 Si deseas sellar varios documentos, puede resultar una tarea repetitiva en la que ocupas mucho de tu tiempo. Por ejemplo, si perteneces a una institución educativa y necesitas sellar diplomas o certificados de tus cursos para un número considerable de personas.
@@ -333,7 +325,6 @@ Veamos un ejemplo. Para evitar rutas absolutas sumamente largas, recomendamos co
 Ya habrás enviado a sellar todos los documentos de tu directorio diplomas. Puedes revisarlo con el subcomando list. Además se ha generado un csv, en este ejemplo diplomas.csv, que contiene el nombre del archivo junto a su document_id y puedes consultar particularmente cada documento gracias al comando show. Este csv creado, podrás utilizarlo para descargar todos los certificados html en un solo para, como se explica en el siguiente punto.
 
 ***
-<div id="multiproof"></div>
 
 ### Descarga múltiples certificados
 
