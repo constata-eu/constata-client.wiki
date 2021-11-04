@@ -279,11 +279,11 @@ Luego observarás la siguiente salida:
 
     We have a started the validation process for https://misitio.eu.
      To verify you manage https://misitio.eu we need you create a file at:
-     https://misitio.eu/misitio_eu_domain_verification.txt
+     https://misitio.eu/constata_eu_domain_verification.txt
      The file constents should be:
      H4Rr11PZsWa20INjPpg5G/5AdE5jdkEfetkAFE89k34TnjKzSTQJKW343jkSjasdJv37hi51547357jshdjlmcccZA=
 
-Copias el código que (la última línea de la salida anterior) dentro del archivo *miSitio_eu_domain_verification.txt* y lo alojas en el primer nivel de tu sitio.
+Copias el código que (la última línea de la salida anterior) dentro del archivo *constata_eu_domain_verification.txt* y lo alojas en el primer nivel de tu sitio.
 
 
 
