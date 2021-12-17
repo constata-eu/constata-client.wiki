@@ -63,14 +63,14 @@ Observarás el siguiente mensaje. Recuerda tomar nota de las 12 palabras de recu
 
     Now, we need you to write down these words on paper, in the order they're presented.
     They are your master seed. Don't write down your master seed password though.
-    01. silver
+    01. gold
     02. nominee
     03. tooth
     04. force
     05. squeeze
     06. aspect
     07. hair
-    08. duck
+    08. cat
     09. donate
     10. gaze
     11. class
