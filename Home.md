@@ -47,8 +47,8 @@ Lo repites:
 
     ? Repeat password ›
 
-
 6. Debes introducir un password para la semilla de tu clave (solo se solicitará en caso de que pierdas el acceso a tus llaves):
+
     ? Type a different password for the master seed ›
 
 Lo repites:
