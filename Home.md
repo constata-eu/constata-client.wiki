@@ -300,7 +300,7 @@ Para observar el estado de la verificación de tu sitio web, debes utilizar el s
 ## Sellar y descargar múltiples documentos
 
 Si deseas sellar varios documentos, puede resultar una tarea repetitiva en la que ocupas mucho de tu tiempo. Por ejemplo, si perteneces a una institución educativa y necesitas sellar diplomas o certificados de tus cursos para un número considerable de personas.
-En ese caso, puedes utilizar nuestros scripts constata-multistamp.sh y constata-multiproof.sh. Son dos scripts muy sencillos escritos en *bash* que puedes [copias o descargar desde aquí](https://github.com/constata-eu/constata-client/tree/main/How%20to's/constata-multistamp). Allí también cuentas con la documentación necesaria para utilizarlos.
+En ese caso, puedes utilizar nuestros scripts constata-multistamp.sh y constata-multiproof.sh. Son dos scripts muy sencillos escritos en *bash* que puedes [copiar o descargar desde aquí](https://github.com/constata-eu/constata-client/tree/main/How%20to's/constata-multistamp). Allí también cuentas con la documentación necesaria para utilizarlos.
 
 
 
