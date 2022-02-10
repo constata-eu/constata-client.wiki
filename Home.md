@@ -295,6 +295,34 @@ Para observar el estado de la verificación de tu sitio web, debes utilizar el s
 
 ***
 
+### Chequear estado de tu cuenta
+
+Para chequear el estado de tu cuenta puedes utilizar el subcomando account-state:
+
+`./constata-cli-linux account-state`
+
+Observarás la siguiente salida:
+
+    {
+      "invoices": [],
+      "missing": "0",
+      "parked_count": 0,
+      "person_id": 888,
+      "token_balance": "444",
+      "total_document_count": 47
+    }
+
+* invoices: muestra si cuentas con un invoice de pago generado.
+* missing: muestra la cantidad de tokens faltantes para sellar los documentos en estado "parked".
+* parked_count: muestra la cantidad de documentos que no han sido aceptados al no contar con tokens suficientes.
+* person_id: muestra el número de identificación de cuenta.
+* token_balance: muestra la cantidad de tokens disponibles para la cuenta.
+* total_document_count: muestra el total de documentos que han sido sellados.
+
+
+
+***
+
 # Casos de Uso
 
 ## Sellar y descargar múltiples documentos
