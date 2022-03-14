@@ -229,7 +229,131 @@ Verás en pantalla información útil sobre cómo utilizar constata-cli:
         website-verifications    Shows the status of your website verification
 
 
+# Instalación y Configuración constata-cli en macOS
 
+1. Descarga el binario
+
+Descarga el binario de constata-cli-macos para utilizar nuestra API.
+
+[Descargar constata-cli-macos](https://github.com/constata-eu/constata-client#c%C3%B3mo-lo-utilizo)
+
+
+2. Otórgale permisos de ejecución:
+
+`chmod +x constata-cli-macos`
+
+3. Ejecuta el binario
+
+`./constata-cli-macos`
+
+Si sucede el siguiente inconveniente sigue los pasos para resolverlo, de lo contrario sigue al paso 4:
+![imagen](https://user-images.githubusercontent.com/57157439/158182270-eccf4187-d0df-4963-bc74-d1ee059327d6.png)
+
+Solución:
+
+Selecciona el menú **Apple** > **Preferencias del Sistema**, hacer clic en **Seguridad y privacidad** y luego en **General**.
+
+
+En esta ventana debes hacer click en el candado para que te permita editar y luego click sobre la opción **Permitir siempre**.
+![imagen](https://user-images.githubusercontent.com/57157439/158183193-82ba5569-39a6-4369-b044-b7e84eaeacf1.png)
+
+Ejecuta el binario nuevamente:
+
+`./constata-cli-macos`
+
+4. Generar clave privada
+
+Observarás esto en pantalla, debes seguir las instrucciones para generar tu clave privada antes de continuar, debés seleccionar "Let's create one now":
+
+
+    Constata's API authenticates you using your own private key.  
+     This key is never sent to our servers, and is stored encrypted in your drive.  
+     We looked here for a config file named constata_conf.json and couldn't find any.  
+     If you already have a config file bring it over, otherwise, we can create one now.
+
+
+    ? What do you want to do? ›  
+    ❯ Let's create one now.  
+      Exit for now. I'll bring my config over.
+
+5. Debes introducir tu password de uso habitual (lo solicitará para sellar documentos)
+
+    ? Type a daily password ›
+
+Lo repites:
+
+    ? Repeat password ›
+
+6. Debes introducir un password para la semilla de tu clave (solo se solicitará en caso de que pierdas el acceso a tus llaves):
+
+    ? Type a different password for the master seed ›
+
+Lo repites:
+
+    ? Repeat password ›
+
+Observarás el siguiente mensaje. Recuerda tomar nota de las 12 palabras de recuperación de tu clave privada, si pierdes el acceso las necesitarás junto al password master seed:
+
+
+    A file has been created in constata_conf.json with your private key
+    encrypted with your daily password.
+
+    Now, we need you to write down these words on paper, in the order they're presented.
+    They are your master seed. Don't write down your master seed password though.
+    01. gold
+    02. nominee
+    03. tooth
+    04. force
+    05. squeeze
+    06. aspect
+    07. hair
+    08. cat
+    09. donate
+    10. gaze
+    11. class
+    12. bundle
+    ? Enter your password ›
+
+Ingresas tu password y ¡ya puedes comenzar a utilizar constata-cli para firmar tus documentos!
+
+Verás en pantalla información útil sobre cómo utilizar constata-cli:
+
+    constata_client 0.1.0
+    Constata <hola@constata.eu>
+    CLI for Constata.eu's Bitcoin timestamping
+
+    USAGE:
+        constata_client [OPTIONS] [SUBCOMMAND]
+
+    FLAGS:
+        -h, --help       
+                Prints help information
+
+        -V, --version    
+                Prints version information
+
+
+    OPTIONS:
+        -c, --config <FILE>          
+                Sets a custom config file
+
+            --password <PASSWORD>    
+                Use this daily password. Will prompt for a password if missing.
+
+
+    SUBCOMMANDS:
+        account-state            Show person's account state including token balance and documents pending to be stamped
+        fetch-each-proof         Downloads a ZIP file containing one self validating HTML proof for each document part.
+        fetch-proof              Downloads a document's self validating HTML proof. A single HTML for all the document
+                                 parts.
+        help                     Prints this message or the help of the given subcommand(s)
+        list                     List all your documents
+        show                     Show a document's timestamping status.
+        stamp                    Timestamps a document. Stores a copy in constata's servers.
+        verify-website           Starts the process of verifying that your public key manages the given website.Yo must
+                                 be able to create a file called 'constata_eu_domain_verification.txt' at the website's
+                                 root level.
+        website-verifications    Shows the status of your website verification
 
 ***
 # Utilizar constata-cli
