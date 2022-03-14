@@ -410,7 +410,7 @@ Luego observarás la siguiente salida:
 
 
 Aquí hay dos líneas muy importantes: "state" y "document_id". Puedes observar "state": "Draft", esto significa que el boletín en el que está incluido el sellado de tu documento aún no ha sido publicado y se encuentra como draft (borrador). Luego cambiará a submitted (enviado) y, finalmente, será publicado y podrás observar "state: published".  
-"document_id" es la cadena de caracteres que identifica a tu documento, puedes observar en nuestra salida d ejemplo "document_id": "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd". Nos será de utilidad para hacer consultas sobre el estado de este documento.
+"document_id" es la cadena de caracteres que identifica a tu documento, puedes observar en nuestra salida de ejemplo "document_id": "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd". Nos será de utilidad para hacer consultas sobre el estado de este documento.
 
 ***
 
