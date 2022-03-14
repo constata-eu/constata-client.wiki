@@ -7,14 +7,13 @@ Si cuentas con una experiencia mínima utilizando la línea de comandos de GNU/L
 **Si necesitas asistencia para la integración de nuestro servicio a tu proyecto, contáctate con nosotros a través de soporte@constata.eu o en https://constata.eu**
 
 
-
-# Instalación y Configuración constata-cli (GNU/Linux)
+# Instalación y Configuración constata-cli en GNU/Linux
 
 1. Descarga el binario
 
 Descarga el binario de constata-cli-linux para utilizar nuestra API.
 
-`wget https://github.com/constata-eu/constata-client/releases/download/rc-2/constata-cli-linux`
+[Descargar constata-cli-linux](https://github.com/constata-eu/constata-client#c%C3%B3mo-lo-utilizo)
 
 2. Otórgale permisos de ejecución:
 
@@ -105,6 +104,118 @@ Verás en pantalla información útil sobre cómo utilizar constata-cli:
 
 
     SUBCOMMANDS:
+        account-state            Show person's account state including token balance and documents pending to be stamped
+        fetch-each-proof         Downloads a ZIP file containing one self validating HTML proof for each document part.
+        fetch-proof              Downloads a document's self validating HTML proof. A single HTML for all the document
+                                 parts.
+        help                     Prints this message or the help of the given subcommand(s)
+        list                     List all your documents
+        show                     Show a document's timestamping status.
+        stamp                    Timestamps a document. Stores a copy in constata's servers.
+        verify-website           Starts the process of verifying that your public key manages the given website.Yo must
+                                 be able to create a file called 'constata_eu_domain_verification.txt' at the website's
+                                 root level.
+        website-verifications    Shows the status of your website verification
+
+
+# Instalación y Configuración constata-cli en MS Windows
+
+1. Descarga el binario
+
+Descarga el binario de constata-cli-win.exe para utilizar nuestra API desde el siguiente link:
+
+[Descargar constata-cli-win.exe](https://github.com/constata-eu/constata-client#c%C3%B3mo-lo-utilizo)
+
+2. Abre una terminal CMD.
+
+3. Ubícate en el directorio que contiene el binario. Por ej., si se encuentra en el directorio Downloads, el comando es
+
+`cd Downloads`
+
+4. Ejecuta el binario para generar las credenciales:
+
+`constata-cli-win.exe`
+
+Observarás esto en pantalla, debes seguir las instrucciones para generar tu clave privada antes de continuar, debés seleccionar "Let's create one now":
+
+
+    Constata's API authenticates you using your own private key.  
+     This key is never sent to our servers, and is stored encrypted in your drive.  
+     We looked here for a config file named constata_conf.json and couldn't find any.  
+     If you already have a config file bring it over, otherwise, we can create one now.
+
+
+    ? What do you want to do? ›  
+    ❯ Let's create one now.  
+      Exit for now. I'll bring my config over.
+
+5. Debes introducir tu password de uso habitual (lo solicitará para sellar documentos)
+
+    ? Type a daily password ›
+
+Lo repites:
+
+    ? Repeat password ›
+
+6. Debes introducir un password para la semilla de tu clave (solo se solicitará en caso de que pierdas el acceso a tus llaves):
+
+    ? Type a different password for the master seed ›
+
+Lo repites:
+
+    ? Repeat password ›
+
+Observarás el siguiente mensaje. Recuerda tomar nota de las 12 palabras de recuperación de tu clave privada, si pierdes el acceso las necesitarás junto al password master seed:
+
+
+    A file has been created in constata_conf.json with your private key
+    encrypted with your daily password.
+
+    Now, we need you to write down these words on paper, in the order they're presented.
+    They are your master seed. Don't write down your master seed password though.
+    01. gold
+    02. nominee
+    03. tooth
+    04. force
+    05. squeeze
+    06. aspect
+    07. hair
+    08. cat
+    09. donate
+    10. gaze
+    11. class
+    12. bundle
+    ? Enter your password ›
+
+Ingresas tu password y ¡ya puedes comenzar a utilizar constata-cli para firmar tus documentos!
+
+Verás en pantalla información útil sobre cómo utilizar constata-cli:
+
+    constata_client 0.1.0
+    Constata <hola@constata.eu>
+    CLI for Constata.eu's Bitcoin timestamping
+
+    USAGE:
+        constata_client [OPTIONS] [SUBCOMMAND]
+
+    FLAGS:
+        -h, --help       
+                Prints help information
+
+        -V, --version    
+                Prints version information
+
+
+    OPTIONS:
+        -c, --config <FILE>          
+                Sets a custom config file
+
+            --password <PASSWORD>    
+                Use this daily password. Will prompt for a password if missing.
+
+
+    SUBCOMMANDS:
+        account-state            Show person's account state including token balance and documents pending to be stamped
         fetch-each-proof         Downloads a ZIP file containing one self validating HTML proof for each document part.
         fetch-proof              Downloads a document's self validating HTML proof. A single HTML for all the document
                                  parts.
@@ -119,15 +230,19 @@ Verás en pantalla información útil sobre cómo utilizar constata-cli:
 
 
 
+
 ***
 # Utilizar constata-cli
+Si copias y pegas los comandos, recuerda reemplazar constata-cli por el binario de tu sistema operativo: _constata-cli-linux_, _constata-cli-win.exe_ o _constata-cli-macos_  
+
+En MS Windows no es necesario el ./ antes de constata-cli-win.exe
 
 ### Sellar un documento
 
-Para selalr un documento, simplemente ejecutas ./constata-cli-linux stamp *[DOCUMENTO]*  
+Para sellar un documento, simplemente ejecutas ./constata-cli stamp *[DOCUMENTO]*  
 Por ejemplo:
 
-`./constata-cli-linux stamp mi_certificado.pdf`
+`./constata-cli stamp mi_certificado.pdf`
 
 Una vez presiones ENTER, te solicitará tu clave habitual
 
@@ -180,7 +295,7 @@ Aquí hay dos líneas muy importantes: "state" y "document_id". Puedes observar 
 
 Para chequear el estado de nuestro documento podemos utilizar el subcomando `show` seguido del "document_id" de nuestro documento:
 
-`./constata-cli-linux show "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd"`
+`./constata-cli show "12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd"`
 
 Solicitará tu password
 
@@ -231,7 +346,7 @@ El documento ya no se encuentra en draft, observamos que su estado a cambiado a 
 
 Para listar todos aquellos documentos que hayas sellado, puedes utilizar el subcomando list:
 
-`./constata-cli-linux list`
+`./constata-cli list`
 
 Solicitará tu password habitual:
 
@@ -252,11 +367,11 @@ la API de Constata (con conexión a Internet).
 
 Para descargar un certificado utilizas el subcomando fetch-proof seguido del "document_id" y rediriges la salida hacia el nombre que deseas para tu certificado html:
 
-*./constata-cli-linux fetch-proof [DOCUMENT_ID] > [NOMBRE_DEL_CERTIFICADO].html*
+*./constata-cli fetch-proof [DOCUMENT_ID] > [NOMBRE_DEL_CERTIFICADO].html*
 
 Por ejemplo,
 
-`./constata-cli-linux fetch-proof 12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd > mi_certificado.html`
+`./constata-cli fetch-proof 12-978ee01df6b3558105de59de795cfaa5e0acf3fc44c8958d81e77c832bc709cd > mi_certificado.html`
 
 ***
 
@@ -269,7 +384,7 @@ Este archivo debe contener el código que obtienes con el subcomando verify-webs
 
 Por ejemplo,
 
-`./constata-cli-linux verify-website https://misitio.eu`
+`./constata-cli verify-website https://misitio.eu`
 
 Solicitará tu password habitual:
 
@@ -291,7 +406,7 @@ Copias el código (la última línea de la salida anterior) dentro del archivo *
 
 Para observar el estado de la verificación de tu sitio web, debes utilizar el subcomando website-verifications:
 
-`./constata-cli-linux website-verifications`
+`./constata-cli website-verifications`
 
 ***
 
@@ -299,7 +414,7 @@ Para observar el estado de la verificación de tu sitio web, debes utilizar el s
 
 Para chequear el estado de tu cuenta puedes utilizar el subcomando account-state:
 
-`./constata-cli-linux account-state`
+`./constata-cli account-state`
 
 Observarás la siguiente salida:
 
