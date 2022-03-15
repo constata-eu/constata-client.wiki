@@ -580,5 +580,6 @@ En ese caso, puedes utilizar nuestros scripts constata-multistamp.sh y constata-
 # Tabla de Compatibilidades del Certificado de Sello de Tiempo  
 
 
-![imagen](https://user-images.githubusercontent.com/57157439/158418220-df62a63d-359a-4db5-bc73-d322063d775c.png)
+![imagen](https://user-images.githubusercontent.com/57157439/158419041-35894c1e-2335-4878-b675-668e923367ed.png)
+
 
