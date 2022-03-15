@@ -246,7 +246,8 @@ Descarga el binario de constata-cli-macos para utilizar nuestra API.
 
 `./constata-cli-macos`
 
-Si sucede el siguiente inconveniente sigue los pasos para resolverlo, de lo contrario sigue al paso 4:
+Si sucede el siguiente inconveniente sigue los pasos para resolverlo, de lo contrario sigue al paso 4:  
+
 ![imagen](https://user-images.githubusercontent.com/57157439/158182270-eccf4187-d0df-4963-bc74-d1ee059327d6.png)
 
 Solución:
@@ -254,7 +255,8 @@ Solución:
 Selecciona el menú **Apple** > **Preferencias del Sistema**, hacer clic en **Seguridad y privacidad** y luego en **General**.
 
 
-En esta ventana debes hacer click en el candado para que te permita editar y luego click sobre la opción **Permitir siempre**.
+En esta ventana debes hacer click en el candado para que te permita editar y luego click sobre la opción **Permitir siempre**.  
+
 ![imagen](https://user-images.githubusercontent.com/57157439/158183193-82ba5569-39a6-4369-b044-b7e84eaeacf1.png)
 
 Ejecuta el binario nuevamente:
@@ -573,5 +575,10 @@ Observarás la siguiente salida:
 Si deseas sellar varios documentos, puede resultar una tarea repetitiva en la que ocupas mucho de tu tiempo. Por ejemplo, si perteneces a una institución educativa y necesitas sellar diplomas o certificados de tus cursos para un número considerable de personas.
 En ese caso, puedes utilizar nuestros scripts constata-multistamp.sh y constata-multiproof.sh. Son dos scripts muy sencillos escritos en *bash* que puedes [copiar o descargar desde aquí](https://github.com/constata-eu/constata-client/tree/main/How%20to's/constata-multistamp). Allí también cuentas con la documentación necesaria para utilizarlos.
 
+***
 
+# Tabla de Compatibilidades del Certificado de Sello de Tiempo  
+
+
+![imagen](https://user-images.githubusercontent.com/57157439/158418220-df62a63d-359a-4db5-bc73-d322063d775c.png)
 
